@@ -34,7 +34,7 @@ flowchart LR
 ## Quick Start
 
 ```bash
-npm install @protectyr-labs/mcp-audit-wrapper
+npm install github:protectyr-labs/mcp-audit-wrapper
 ```
 
 ```typescript
